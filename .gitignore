@@ -1,0 +1,65 @@
+# Environment variables and sensitive data
+.env
+.env.local
+.env.*.local
+
+# Session files and cookies
+linkedin_session.json
+*.session
+*.cookies
+
+# Output files (optional - you can remove these if you want to track them)
+*.csv
+*.json
+dice_jobs.csv
+dice_jobs.json
+dice_test.csv
+dice_test.json
+master_jobs.csv
+master_jobs.json
+
+# Python cache and virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+linkedin_scraper_env/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Chrome driver logs
+chromedriver.log
